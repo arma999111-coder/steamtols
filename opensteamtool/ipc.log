@@ -1,0 +1,7 @@
+[2026-08-12 16:04:10.567] [warning] [tid=14188] [Hooks_IPC.cpp:162 Hooks_IPC::RegisterHandlers()] [Handler Disabled] no IPC spec for IClientUser::GetSteamID pre=no post=yes
+[2026-08-12 16:04:10.567] [warning] [tid=14188] [Hooks_IPC.cpp:162 Hooks_IPC::RegisterHandlers()] [Handler Disabled] no IPC spec for IClientUser::GetAppOwnershipTicketExtendedData pre=no post=yes
+[2026-08-12 16:04:10.567] [warning] [tid=14188] [Hooks_IPC.cpp:162 Hooks_IPC::RegisterHandlers()] [Handler Disabled] no IPC spec for IClientUser::RequestEncryptedAppTicket pre=no post=yes
+[2026-08-12 16:04:10.567] [warning] [tid=14188] [Hooks_IPC.cpp:162 Hooks_IPC::RegisterHandlers()] [Handler Disabled] no IPC spec for IClientUser::GetEncryptedAppTicket pre=no post=yes
+[2026-08-12 16:04:10.567] [warning] [tid=14188] [Hooks_IPC.cpp:162 Hooks_IPC::RegisterHandlers()] [Handler Disabled] no IPC spec for IClientUtils::GetAppID pre=no post=yes
+[2026-08-12 16:04:10.567] [warning] [tid=14188] [Hooks_IPC.cpp:162 Hooks_IPC::RegisterHandlers()] [Handler Disabled] no IPC spec for IClientUtils::GetAPICallResult pre=no post=yes
+[2026-08-12 16:04:10.567] [info] [tid=14188] [Hooks_IPC.cpp:145 Hooks_IPC::Install()] Hooks_IPC: 0 handlers registered

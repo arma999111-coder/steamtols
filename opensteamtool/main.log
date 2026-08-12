@@ -1,0 +1,52 @@
+[2026-08-12 16:03:58.292] [info] [tid=14188] [Log.cpp:87 Log::Init()] Log initialised at C:\Program Files (x86)\Steam\opensteamtool
+[2026-08-12 16:03:58.292] [info] [tid=14188] [dllmain.cpp:48 InitThread()] OpenSteamTool init thread started
+[2026-08-12 16:03:58.301] [info] [tid=14188] [dllmain.cpp:33 InitializeSteamComponents()] Loaded steamclient64.dll from C:\Program Files (x86)\Steam\steamclient64.dll
+[2026-08-12 16:03:58.301] [info] [tid=14188] [Config.cpp:80 Config::Load()] Config file not found, using defaults
+[2026-08-12 16:03:58.301] [info] [tid=14188] [Config.cpp:87 Config::Load()] Config loaded: manifest.url=opensteamtool log.level=debug lua.paths=0 remote.url_template=<default>
+[2026-08-12 16:03:58.304] [info] [tid=14188] [Log.cpp:114 Log::InitModules()] Module loggers initialised at C:\Program Files (x86)\Steam\opensteamtool level=1
+[2026-08-12 16:03:58.304] [info] [tid=14188] [Log.cpp:130 Log::InstallPlatformLogSink()] OSTPlatform log sink installed -> platform module
+[2026-08-12 16:03:58.330] [info] [tid=14188] [SteamDiagnostics.cpp:80 SteamDiagnostics::Initialize()] SteamDiagnostics: ost.version=1.4.8 build=1785799196 steamclient64.sha256=86112382982fa855086f566b2fb8343290e798849029337dcfeecba0d5051b5e steamui.sha256=af6ca9193dd6d502fad83d4a51ea29fe156699c2dfcf5739f9f70ca659d2b83d
+[2026-08-12 16:03:58.330] [info] [tid=14188] [RemoteToml.cpp:89 RemoteToml::Fetch()] RemoteToml(pattern/steamui): sha256 = af6ca9193dd6d502fad83d4a51ea29fe156699c2dfcf5739f9f70ca659d2b83d (0 ms)
+[2026-08-12 16:03:58.330] [info] [tid=14188] [RemoteToml.cpp:112 RemoteToml::Fetch()] RemoteToml(pattern/steamui): downloading https://raw.githubusercontent.com/OpenSteam001/steam-monitor/pattern/steamui/af6ca9193dd6d502fad83d4a51ea29fe156699c2dfcf5739f9f70ca659d2b83d.toml
+[2026-08-12 16:04:00.367] [warning] [tid=14188] [RemoteToml.cpp:127 RemoteToml::Fetch()] RemoteToml(pattern/steamui): mirror failed (https://raw.githubusercontent.com/OpenSteam001/steam-monitor/pattern/steamui/af6ca9193dd6d502fad83d4a51ea29fe156699c2dfcf5739f9f70ca659d2b83d.toml ok=false HTTP=0), falling back
+[2026-08-12 16:04:00.367] [info] [tid=14188] [RemoteToml.cpp:112 RemoteToml::Fetch()] RemoteToml(pattern/steamui): downloading https://cdn.jsdelivr.net/gh/OpenSteam001/steam-monitor@pattern/steamui/af6ca9193dd6d502fad83d4a51ea29fe156699c2dfcf5739f9f70ca659d2b83d.toml
+[2026-08-12 16:04:02.410] [warning] [tid=14188] [RemoteToml.cpp:153 RemoteToml::Fetch()] RemoteToml(pattern/steamui): remote failed (last URL https://cdn.jsdelivr.net/gh/OpenSteam001/steam-monitor@pattern/steamui/af6ca9193dd6d502fad83d4a51ea29fe156699c2dfcf5739f9f70ca659d2b83d.toml HTTP 0); falling back to local cache C:\Program Files (x86)\Steam\opensteamtool\pattern\steamui\af6ca9193dd6d502fad83d4a51ea29fe156699c2dfcf5739f9f70ca659d2b83d.toml
+[2026-08-12 16:04:02.411] [info] [tid=14188] [PatternLoader.cpp:190 PatternLoader::Load()] PatternLoader: loaded 10 patterns for steamui (cache fallback)
+[2026-08-12 16:04:02.411] [info] [tid=14188] [RemoteToml.cpp:89 RemoteToml::Fetch()] RemoteToml(pattern/steamclient): sha256 = 86112382982fa855086f566b2fb8343290e798849029337dcfeecba0d5051b5e (0 ms)
+[2026-08-12 16:04:02.411] [info] [tid=14188] [RemoteToml.cpp:112 RemoteToml::Fetch()] RemoteToml(pattern/steamclient): downloading https://raw.githubusercontent.com/OpenSteam001/steam-monitor/pattern/steamclient/86112382982fa855086f566b2fb8343290e798849029337dcfeecba0d5051b5e.toml
+[2026-08-12 16:04:04.450] [warning] [tid=14188] [RemoteToml.cpp:127 RemoteToml::Fetch()] RemoteToml(pattern/steamclient): mirror failed (https://raw.githubusercontent.com/OpenSteam001/steam-monitor/pattern/steamclient/86112382982fa855086f566b2fb8343290e798849029337dcfeecba0d5051b5e.toml ok=false HTTP=0), falling back
+[2026-08-12 16:04:04.450] [info] [tid=14188] [RemoteToml.cpp:112 RemoteToml::Fetch()] RemoteToml(pattern/steamclient): downloading https://cdn.jsdelivr.net/gh/OpenSteam001/steam-monitor@pattern/steamclient/86112382982fa855086f566b2fb8343290e798849029337dcfeecba0d5051b5e.toml
+[2026-08-12 16:04:06.481] [warning] [tid=14188] [RemoteToml.cpp:153 RemoteToml::Fetch()] RemoteToml(pattern/steamclient): remote failed (last URL https://cdn.jsdelivr.net/gh/OpenSteam001/steam-monitor@pattern/steamclient/86112382982fa855086f566b2fb8343290e798849029337dcfeecba0d5051b5e.toml HTTP 0); falling back to local cache C:\Program Files (x86)\Steam\opensteamtool\pattern\steamclient\86112382982fa855086f566b2fb8343290e798849029337dcfeecba0d5051b5e.toml
+[2026-08-12 16:04:06.482] [info] [tid=14188] [PatternLoader.cpp:190 PatternLoader::Load()] PatternLoader: loaded 25 patterns for steamclient (cache fallback)
+[2026-08-12 16:04:06.482] [info] [tid=14188] [RemoteToml.cpp:89 RemoteToml::Fetch()] RemoteToml(ipc/steamclient): sha256 = 86112382982fa855086f566b2fb8343290e798849029337dcfeecba0d5051b5e (0 ms)
+[2026-08-12 16:04:06.482] [info] [tid=14188] [RemoteToml.cpp:112 RemoteToml::Fetch()] RemoteToml(ipc/steamclient): downloading https://raw.githubusercontent.com/OpenSteam001/steam-monitor/ipc/steamclient/86112382982fa855086f566b2fb8343290e798849029337dcfeecba0d5051b5e.toml
+[2026-08-12 16:04:08.527] [warning] [tid=14188] [RemoteToml.cpp:127 RemoteToml::Fetch()] RemoteToml(ipc/steamclient): mirror failed (https://raw.githubusercontent.com/OpenSteam001/steam-monitor/ipc/steamclient/86112382982fa855086f566b2fb8343290e798849029337dcfeecba0d5051b5e.toml ok=false HTTP=0), falling back
+[2026-08-12 16:04:08.527] [info] [tid=14188] [RemoteToml.cpp:112 RemoteToml::Fetch()] RemoteToml(ipc/steamclient): downloading https://cdn.jsdelivr.net/gh/OpenSteam001/steam-monitor@ipc/steamclient/86112382982fa855086f566b2fb8343290e798849029337dcfeecba0d5051b5e.toml
+[2026-08-12 16:04:10.564] [warning] [tid=14188] [RemoteToml.cpp:176 RemoteToml::Fetch()] RemoteToml(ipc/steamclient): no source available (last URL: https://cdn.jsdelivr.net/gh/OpenSteam001/steam-monitor@ipc/steamclient/86112382982fa855086f566b2fb8343290e798849029337dcfeecba0d5051b5e.toml HTTP 0)
+[2026-08-12 16:04:10.566] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: GetAppByID resolved via RVA 0x5E8B90
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: MarkAppChange resolved via RVA 0x6707A0
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: RepeatedFieldUint32_Add resolved via RVA 0x6CA9E0
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: FillInAppOverview resolved via RVA 0x5E6280
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: BuildCompleteAppOverviewChange resolved via RVA 0x5E12A0
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: CSteamUIAppControllerRunFrame resolved via RVA 0x5F67D0
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: SendCallbackToPipe resolved via RVA 0x974C80
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: ConfigStoreGetBinary resolved via RVA 0x5B9E10
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: GetPipeClient resolved via RVA 0x87F0B0
+[2026-08-12 16:04:10.567] [info] [tid=2688] [ConfigFileWatcher.cpp:95 ConfigFileWatcher::`anonymous-namespace'::WatcherThread()] Watching config file: C:\Program Files (x86)\Steam\opensteamtool.toml
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: IPCProcessMessage resolved via RVA 0x87E6C0
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: BuildDepotDependency resolved via RVA 0x4B73B0
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: CUtlBufferEnsureCapacity resolved via RVA 0xCD5DD0
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: GetAppIDForCurrentPipe resolved via RVA 0x96F730
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: GetAppDataFromAppInfo resolved via RVA 0x4A8D80
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: SpawnProcess resolved via RVA 0x9D9B30
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: BuildSpawnEnvBlock resolved via RVA 0x9D84D0
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: OptedInMask resolved via RVA 0x5E3740
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: PchMsgNameFromEMsg resolved via RVA 0xD029B0
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: BBuildAndAsyncSendFrame resolved via RVA 0xD21920
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: RecvPkt resolved via RVA 0x59C910
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: CUtlMemoryGrow resolved via RVA 0xE8230
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: MarkLicenseAsChanged resolved via RVA 0x9CC390
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: ProcessPendingLicenseUpdates resolved via RVA 0x9B5E90
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: GetPackageInfo resolved via RVA 0x4AA360
+[2026-08-12 16:04:10.567] [debug] [tid=14188] [PatternLoader.cpp:241 PatternLoader::FindPattern()] PatternLoader: CheckAppOwnership resolved via RVA 0x9BF8A0
+[2026-08-12 16:04:10.567] [info] [tid=14188] [dllmain.cpp:84 InitThread()] OpenSteamTool init complete

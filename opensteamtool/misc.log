@@ -1,0 +1,5 @@
+[2026-08-12 16:04:15.455] [debug] [tid=11124] [VehCommon.h:98 VehCommon::CaptureRcxTo()] CaptureRcxTo GetAppIDForCurrentPipe: captured 0x7ffc67ab42b0
+[2026-08-12 16:04:15.494] [debug] [tid=11124] [VehCommon.h:98 VehCommon::CaptureRcxTo()] CaptureRcxTo GetPackageInfo: captured 0x7ffc67ab5210
+[2026-08-12 16:04:15.499] [debug] [tid=13332] [VehCommon.h:98 VehCommon::CaptureRcxTo()] CaptureRcxTo MarkAppChange: captured 0x7ffcaf426010
+[2026-08-12 16:04:28.705] [debug] [tid=13332] [VehCommon.h:98 VehCommon::CaptureRcxTo()] CaptureRcxTo GetAppByID: captured 0x1c40bc62800
+[2026-08-12 16:04:28.961] [debug] [tid=11124] [VehCommon.h:98 VehCommon::CaptureRcxTo()] CaptureRcxTo GetAppDataFromAppInfo: captured 0x1c4114a4250

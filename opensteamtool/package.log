@@ -1,0 +1,4 @@
+[2026-08-12 16:04:10.567] [debug] [tid=4640] [LuaFileWatcher.cpp:137 LuaFileWatcher::`anonymous-namespace'::WatcherThread()] Watching Lua directory: C:\Program Files (x86)\Steam\config\lua
+[2026-08-12 16:04:15.073] [debug] [tid=11124] [Hooks_Package.cpp:94 `anonymous-namespace'::hkCheckAppOwnership()] CheckAppOwnership: captured CUser 0x1c4114a0dc0
+[2026-08-12 16:04:28.705] [info] [tid=11124] [Hooks_Package.cpp:61 `anonymous-namespace'::InitFakeLicenseOnce()] InitFakeLicense(PackageId=0): adding 68 apps, oldSize=196
+[2026-08-12 16:04:28.705] [debug] [tid=11124] [Hooks_Package.cpp:30 `anonymous-namespace'::MarkLicenseAsChangedAndProcessUpdates()] MarkLicenseAsChangedAndProcessUpdates: marked package 0 as changed and processed updates

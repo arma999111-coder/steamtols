@@ -1,0 +1,5 @@
+[2026-08-12 16:04:15.498] [debug] [tid=11124] [Hooks_NetPacket.cpp:866 Hooks_NetPacket_OnlineFix::HandleSend()] OnlineFix: original body:
+client_os_type: 16
+cloud_gaming_platform: 0
+recent_reauthentication: true
+

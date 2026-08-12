@@ -1,0 +1,592 @@
+[2026-08-12 16:04:15.073] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientLogon(5514) (cbBody=742, cbHdr=14)
+[2026-08-12 16:04:15.432] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientServersAvailable(5501) (cbBody=78, cbHdr=20)
+[2026-08-12 16:04:15.432] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientServersAvailable(5501) (cbBody=78, cbHdr=20)
+[2026-08-12 16:04:15.432] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientLogOnResponse(751) (cbBody=91, cbHdr=20)
+[2026-08-12 16:04:15.432] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientCurrentUIMode(5597) (cbBody=4, cbHdr=23)
+[2026-08-12 16:04:15.432] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientGetAppOwnershipTicket(857) (cbBody=2, cbHdr=23)
+[2026-08-12 16:04:15.432] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=41, cbHdr=52)
+[2026-08-12 16:04:15.432] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: RemoteClient.NotifyOnline#1
+[2026-08-12 16:04:15.455] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientCurrentUIMode(5597) (cbBody=4, cbHdr=23)
+[2026-08-12 16:04:15.455] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=16, cbHdr=69)
+[2026-08-12 16:04:15.455] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: ClientMetrics.ClientIPv6ConnectivityReport#1
+[2026-08-12 16:04:15.455] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientConnectionStats(710) (cbBody=71, cbHdr=23)
+[2026-08-12 16:04:15.455] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientAccountInfo(768) (cbBody=19, cbHdr=20)
+[2026-08-12 16:04:15.455] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientEmailAddrInfo(5456) (cbBody=30, cbHdr=20)
+[2026-08-12 16:04:15.455] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientFriendsList(767) (cbBody=41, cbHdr=20)
+[2026-08-12 16:04:15.455] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPlayerNicknameList(5587) (cbBody=4, cbHdr=20)
+[2026-08-12 16:04:15.455] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientLicenseList(780) (cbBody=3228, cbHdr=20)
+[2026-08-12 16:04:15.455] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientWalletInfoUpdate(5528) (cbBody=16, cbHdr=20)
+[2026-08-12 16:04:15.455] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientGameConnectTokens(779) (cbBody=222, cbHdr=20)
+[2026-08-12 16:04:15.455] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPlayingSessionState(9600) (cbBody=4, cbHdr=20)
+[2026-08-12 16:04:15.455] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=0, cbHdr=69)
+[2026-08-12 16:04:15.455] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Player.GetCommunityPreferences#1
+[2026-08-12 16:04:15.455] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=0, cbHdr=71)
+[2026-08-12 16:04:15.455] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Credentials.GetAccountAuthSecret#1
+[2026-08-12 16:04:15.494] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientGamesPlayedWithDataBlob(5410) (cbBody=6, cbHdr=23)
+[2026-08-12 16:04:15.498] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientPICSChangesSinceRequest(8901) (cbBody=9, cbHdr=32)
+[2026-08-12 16:04:15.499] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=0, cbHdr=71)
+[2026-08-12 16:04:15.499] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Credentials.GetSteamGuardDetails#1
+[2026-08-12 16:04:15.506] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientServerTimestampRequest(9802) (cbBody=3, cbHdr=32)
+[2026-08-12 16:04:15.619] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg Unknown(9803) (cbBody=10, cbHdr=9)
+[2026-08-12 16:04:15.619] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethod(146) (cbBody=0, cbHdr=69)
+[2026-08-12 16:04:15.619] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientServersAvailable(5501) (cbBody=78, cbHdr=20)
+[2026-08-12 16:04:15.680] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientFriendsGroupsList(5553) (cbBody=4, cbHdr=20)
+[2026-08-12 16:04:15.805] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientGetAppOwnershipTicketResponse(858) (cbBody=185, cbHdr=29)
+[2026-08-12 16:04:15.835] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPICSChangesSinceResponse(8902) (cbBody=243, cbHdr=29)
+[2026-08-12 16:04:15.836] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=40, cbHdr=70)
+[2026-08-12 16:04:15.836] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Credentials.GetAccountAuthSecret#1
+[2026-08-12 16:04:15.836] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=44, cbHdr=68)
+[2026-08-12 16:04:15.836] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Player.GetCommunityPreferences#1
+[2026-08-12 16:04:15.836] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=0, cbHdr=64)
+[2026-08-12 16:04:15.836] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Store.GetStorePreferences#1
+[2026-08-12 16:04:15.836] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=14, cbHdr=70)
+[2026-08-12 16:04:15.836] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Credentials.GetSteamGuardDetails#1
+[2026-08-12 16:04:15.867] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientPICSProductInfoRequest(8903) (cbBody=832, cbHdr=32)
+[2026-08-12 16:04:16.177] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=50, cbHdr=63)
+[2026-08-12 16:04:16.177] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Store.GetStorePreferences#1
+[2026-08-12 16:04:16.239] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPICSProductInfoResponse(8904) (cbBody=1980, cbHdr=29)
+[2026-08-12 16:04:17.970] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=4, cbHdr=68)
+[2026-08-12 16:04:17.970] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Offline.GetOfflineLogonTicket#1
+[2026-08-12 16:04:18.343] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=592, cbHdr=67)
+[2026-08-12 16:04:18.343] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Offline.GetOfflineLogonTicket#1
+[2026-08-12 16:04:20.469] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientRequestFriendData(815) (cbBody=30, cbHdr=23)
+[2026-08-12 16:04:20.842] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPersonaState(766) (cbBody=77, cbHdr=20)
+[2026-08-12 16:04:20.842] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPersonaState(766) (cbBody=71, cbHdr=20)
+[2026-08-12 16:04:20.842] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPersonaState(766) (cbBody=78, cbHdr=20)
+[2026-08-12 16:04:21.280] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientPICSProductInfoRequest(8903) (cbBody=826, cbHdr=32)
+[2026-08-12 16:04:21.653] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPICSProductInfoResponse(8904) (cbBody=21947, cbHdr=29)
+[2026-08-12 16:04:21.778] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientPICSProductInfoRequest(8903) (cbBody=2095, cbHdr=32)
+[2026-08-12 16:04:22.153] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPICSProductInfoResponse(8904) (cbBody=10488, cbHdr=29)
+[2026-08-12 16:04:22.153] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientPICSAccessTokenRequest(8905) (cbBody=206, cbHdr=32)
+[2026-08-12 16:04:22.464] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPICSAccessTokenResponse(8906) (cbBody=780, cbHdr=29)
+[2026-08-12 16:04:22.464] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientPICSProductInfoRequest(8903) (cbBody=5, cbHdr=32)
+[2026-08-12 16:04:22.775] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPICSProductInfoResponse(8904) (cbBody=44, cbHdr=29)
+[2026-08-12 16:04:27.584] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientPICSProductInfoRequest(8903) (cbBody=2220, cbHdr=32)
+[2026-08-12 16:04:28.081] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPICSProductInfoResponse(8904) (cbBody=256428, cbHdr=29)
+[2026-08-12 16:04:28.207] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPICSProductInfoResponse(8904) (cbBody=255753, cbHdr=29)
+[2026-08-12 16:04:28.210] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPICSProductInfoResponse(8904) (cbBody=640, cbHdr=29)
+[2026-08-12 16:04:28.300] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=5, cbHdr=66)
+[2026-08-12 16:04:28.300] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Cloud.GetAppFileChangelist#1
+[2026-08-12 16:04:28.330] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientPICSProductInfoRequest(8903) (cbBody=12, cbHdr=32)
+[2026-08-12 16:04:28.640] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=150, cbHdr=64)
+[2026-08-12 16:04:28.641] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Cloud.GetAppFileChangelist#1
+[2026-08-12 16:04:28.704] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=11, cbHdr=57)
+[2026-08-12 16:04:28.704] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Cloud.ClientLogUploadCheck#1
+[2026-08-12 16:04:28.704] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=0, cbHdr=71)
+[2026-08-12 16:04:28.704] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Player.ClientGetLastPlayedTimes#1
+[2026-08-12 16:04:28.704] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPICSProductInfoResponse(8904) (cbBody=81, cbHdr=29)
+[2026-08-12 16:04:28.704] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientPICSAccessTokenRequest(8905) (cbBody=2, cbHdr=32)
+[2026-08-12 16:04:28.704] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=0, cbHdr=68)
+[2026-08-12 16:04:28.704] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: ChatRoom.GetMyChatRoomGroups#1
+[2026-08-12 16:04:28.704] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=3, cbHdr=68)
+[2026-08-12 16:04:28.704] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Cloud.ClientGetAppQuotaUsage#1
+[2026-08-12 16:04:28.708] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientRequestItemAnnouncements(5577) (cbBody=0, cbHdr=23)
+[2026-08-12 16:04:28.708] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientRequestCommentNotifications(5583) (cbBody=0, cbHdr=23)
+[2026-08-12 16:04:28.708] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientChatRequestOfflineMessageCount(7524) (cbBody=0, cbHdr=23)
+[2026-08-12 16:04:28.780] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientChangeStatus(716) (cbBody=15, cbHdr=23)
+[2026-08-12 16:04:28.780] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=507, cbHdr=79)
+[2026-08-12 16:04:28.780] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Authentication.GenerateAccessTokenForApp#1
+[2026-08-12 16:04:28.781] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=14, cbHdr=94)
+[2026-08-12 16:04:28.781] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: MarketingMessages.DoesUserHavePendingMarketingMessages#1
+[2026-08-12 16:04:28.783] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=13, cbHdr=61)
+[2026-08-12 16:04:28.783] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: CloudConfigStore.Download#1
+[2026-08-12 16:04:28.827] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=18, cbHdr=57)
+[2026-08-12 16:04:28.827] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: ClientMetrics.ReportClientArgs#1
+[2026-08-12 16:04:28.842] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=0, cbHdr=66)
+[2026-08-12 16:04:28.842] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Player.GetCommunityPreferences#1
+[2026-08-12 16:04:28.843] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=4, cbHdr=61)
+[2026-08-12 16:04:28.843] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Store.GetStorePreferences#1
+[2026-08-12 16:04:28.843] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=0, cbHdr=68)
+[2026-08-12 16:04:28.843] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: SteamNotification.GetPreferences#1
+[2026-08-12 16:04:28.858] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=11)
+[2026-08-12 16:04:28.883] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=252, cbHdr=11)
+[2026-08-12 16:04:28.964] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=21, cbHdr=52)
+[2026-08-12 16:04:28.964] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Store.GetTagList#1
+[2026-08-12 16:04:28.978] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientServerTimestampRequest(9802) (cbBody=4, cbHdr=32)
+[2026-08-12 16:04:28.978] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=4, cbHdr=61)
+[2026-08-12 16:04:28.978] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Store.GetStorePreferences#1
+[2026-08-12 16:04:28.978] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=0, cbHdr=66)
+[2026-08-12 16:04:28.978] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Player.GetCommunityPreferences#1
+[2026-08-12 16:04:28.979] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=0, cbHdr=61)
+[2026-08-12 16:04:28.979] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Player.GetPrivacySettings#1
+[2026-08-12 16:04:28.979] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=0, cbHdr=72)
+[2026-08-12 16:04:28.979] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: AccountPrivateApps.GetPrivateAppList#1
+[2026-08-12 16:04:29.106] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=4, cbHdr=75)
+[2026-08-12 16:04:29.106] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: FriendMessages.GetActiveMessageSessions#1
+[2026-08-12 16:04:29.106] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=0, cbHdr=61)
+[2026-08-12 16:04:29.106] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: FriendsList.GetCategories#1
+[2026-08-12 16:04:29.106] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=0, cbHdr=60)
+[2026-08-12 16:04:29.106] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: FriendsList.GetFavorites#1
+[2026-08-12 16:04:29.106] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=0, cbHdr=62)
+[2026-08-12 16:04:29.106] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: FriendsList.GetFriendsList#1
+[2026-08-12 16:04:29.107] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientChangeStatus(716) (cbBody=8, cbHdr=23)
+[2026-08-12 16:04:29.121] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=0, cbHdr=64)
+[2026-08-12 16:04:29.121] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: ChatRoom.GetMyChatRoomGroups#1
+[2026-08-12 16:04:29.262] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=0, cbHdr=66)
+[2026-08-12 16:04:29.262] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Player.GetCommunityPreferences#1
+[2026-08-12 16:04:33.420] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=63)
+[2026-08-12 16:04:33.420] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: ChatRoom.GetMyChatRoomGroups#1
+[2026-08-12 16:04:33.420] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPICSAccessTokenResponse(8906) (cbBody=2, cbHdr=29)
+[2026-08-12 16:04:33.421] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientChatOfflineMessageNotification(7523) (cbBody=2, cbHdr=20)
+[2026-08-12 16:04:33.421] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=17, cbHdr=66)
+[2026-08-12 16:04:33.421] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Cloud.ClientGetAppQuotaUsage#1
+[2026-08-12 16:04:33.421] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=1306, cbHdr=69)
+[2026-08-12 16:04:33.421] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Player.ClientGetLastPlayedTimes#1
+[2026-08-12 16:04:33.421] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=17, cbHdr=63)
+[2026-08-12 16:04:33.421] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: CloudConfigStore.Download#1
+[2026-08-12 16:04:33.421] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=524, cbHdr=78)
+[2026-08-12 16:04:33.421] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Authentication.GenerateAccessTokenForApp#1
+[2026-08-12 16:04:33.421] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=4, cbHdr=92)
+[2026-08-12 16:04:33.421] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: MarketingMessages.DoesUserHavePendingMarketingMessages#1
+[2026-08-12 16:04:33.421] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=7, cbHdr=66)
+[2026-08-12 16:04:33.421] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Cloud.GetAppFileChangelist#1
+[2026-08-12 16:04:33.528] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientPICSProductInfoRequest(8903) (cbBody=643, cbHdr=32)
+[2026-08-12 16:04:33.529] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg Unknown(9803) (cbBody=11, cbHdr=9)
+[2026-08-12 16:04:33.712] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=63)
+[2026-08-12 16:04:33.712] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: ChatRoom.GetMyChatRoomGroups#1
+[2026-08-12 16:04:33.713] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=60)
+[2026-08-12 16:04:33.713] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: FriendsList.GetCategories#1
+[2026-08-12 16:04:33.713] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=59)
+[2026-08-12 16:04:33.713] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: FriendsList.GetFavorites#1
+[2026-08-12 16:04:33.713] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=50, cbHdr=74)
+[2026-08-12 16:04:33.713] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: FriendMessages.GetActiveMessageSessions#1
+[2026-08-12 16:04:33.713] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=43, cbHdr=61)
+[2026-08-12 16:04:33.713] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: FriendsList.GetFriendsList#1
+[2026-08-12 16:04:33.759] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=2, cbHdr=74)
+[2026-08-12 16:04:33.759] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: AccountPrivateApps.GetPrivateAppList#1
+[2026-08-12 16:04:33.759] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=44, cbHdr=68)
+[2026-08-12 16:04:33.759] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Player.GetCommunityPreferences#1
+[2026-08-12 16:04:33.759] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=57)
+[2026-08-12 16:04:33.759] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Store.GetTagList#1
+[2026-08-12 16:04:33.759] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=50, cbHdr=63)
+[2026-08-12 16:04:33.759] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Store.GetStorePreferences#1
+[2026-08-12 16:04:33.759] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=50, cbHdr=63)
+[2026-08-12 16:04:33.759] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Store.GetStorePreferences#1
+[2026-08-12 16:04:33.759] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=108, cbHdr=70)
+[2026-08-12 16:04:33.759] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: SteamNotification.GetPreferences#1
+[2026-08-12 16:04:33.759] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=14, cbHdr=63)
+[2026-08-12 16:04:33.759] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Player.GetPrivacySettings#1
+[2026-08-12 16:04:33.759] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=6, cbHdr=64)
+[2026-08-12 16:04:33.759] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Cloud.GetAppFileChangelist#1
+[2026-08-12 16:04:33.759] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=44, cbHdr=68)
+[2026-08-12 16:04:33.759] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Player.GetCommunityPreferences#1
+[2026-08-12 16:04:33.759] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=44, cbHdr=68)
+[2026-08-12 16:04:33.759] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Player.GetCommunityPreferences#1
+[2026-08-12 16:04:33.774] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=1727, cbHdr=11)
+[2026-08-12 16:04:33.789] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=0, cbHdr=66)
+[2026-08-12 16:04:33.789] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Player.GetPerFriendPreferences#1
+[2026-08-12 16:04:33.789] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=0, cbHdr=67)
+[2026-08-12 16:04:33.789] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Chat.RequestFriendPersonaStates#1
+[2026-08-12 16:04:33.789] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=47007, cbHdr=11)
+[2026-08-12 16:04:33.836] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPersonaState(766) (cbBody=132, cbHdr=20)
+[2026-08-12 16:04:33.851] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientRequestFriendData(815) (cbBody=39, cbHdr=23)
+[2026-08-12 16:04:33.860] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPICSProductInfoResponse(8904) (cbBody=1479, cbHdr=29)
+[2026-08-12 16:04:33.860] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientPICSAccessTokenRequest(8905) (cbBody=19, cbHdr=32)
+[2026-08-12 16:04:33.873] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=56, cbHdr=56)
+[2026-08-12 16:04:33.873] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: StoreBrowse.GetItems#1
+[2026-08-12 16:04:33.874] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=8, cbHdr=75)
+[2026-08-12 16:04:33.874] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: SteamNotification.GetSteamNotifications#1
+[2026-08-12 16:04:34.080] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=66)
+[2026-08-12 16:04:34.081] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Chat.RequestFriendPersonaStates#1
+[2026-08-12 16:04:34.142] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPersonaState(766) (cbBody=124, cbHdr=20)
+[2026-08-12 16:04:34.142] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPersonaState(766) (cbBody=28, cbHdr=20)
+[2026-08-12 16:04:34.142] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=68)
+[2026-08-12 16:04:34.142] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Player.GetPerFriendPreferences#1
+[2026-08-12 16:04:34.181] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPICSAccessTokenResponse(8906) (cbBody=19, cbHdr=29)
+[2026-08-12 16:04:34.182] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPersonaState(766) (cbBody=50, cbHdr=20)
+[2026-08-12 16:04:34.182] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPersonaState(766) (cbBody=77, cbHdr=20)
+[2026-08-12 16:04:34.182] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPersonaState(766) (cbBody=78, cbHdr=20)
+[2026-08-12 16:04:34.182] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPersonaState(766) (cbBody=71, cbHdr=20)
+[2026-08-12 16:04:34.249] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=8, cbHdr=77)
+[2026-08-12 16:04:34.249] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: SteamNotification.GetSteamNotifications#1
+[2026-08-12 16:04:34.249] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=2887, cbHdr=58)
+[2026-08-12 16:04:34.249] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: StoreBrowse.GetItems#1
+[2026-08-12 16:04:34.250] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=929, cbHdr=11)
+[2026-08-12 16:04:34.264] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=1526, cbHdr=11)
+[2026-08-12 16:04:34.325] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethod(146) (cbBody=20, cbHdr=49)
+[2026-08-12 16:04:34.388] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=1727, cbHdr=11)
+[2026-08-12 16:04:34.388] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=47007, cbHdr=11)
+[2026-08-12 16:04:34.402] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=929, cbHdr=11)
+[2026-08-12 16:04:34.403] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=1526, cbHdr=11)
+[2026-08-12 16:04:34.572] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=1727, cbHdr=11)
+[2026-08-12 16:04:34.603] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethod(146) (cbBody=17, cbHdr=49)
+[2026-08-12 16:04:34.603] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethod(146) (cbBody=17, cbHdr=49)
+[2026-08-12 16:04:34.607] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=2, cbHdr=71)
+[2026-08-12 16:04:34.607] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Player.GetNewSteamAnnouncementState#1
+[2026-08-12 16:04:34.696] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientPICSProductInfoRequest(8903) (cbBody=69, cbHdr=32)
+[2026-08-12 16:04:34.749] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethod(146) (cbBody=20, cbHdr=49)
+[2026-08-12 16:04:34.884] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethod(146) (cbBody=17, cbHdr=49)
+[2026-08-12 16:04:34.884] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethod(146) (cbBody=20, cbHdr=49)
+[2026-08-12 16:04:34.912] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=125, cbHdr=73)
+[2026-08-12 16:04:34.912] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Player.GetNewSteamAnnouncementState#1
+[2026-08-12 16:04:35.009] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPICSProductInfoResponse(8904) (cbBody=3845, cbHdr=29)
+[2026-08-12 16:04:35.010] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethod(146) (cbBody=20, cbHdr=49)
+[2026-08-12 16:04:35.083] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientPICSProductInfoRequest(8903) (cbBody=13, cbHdr=32)
+[2026-08-12 16:04:35.146] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethod(146) (cbBody=17, cbHdr=49)
+[2026-08-12 16:04:35.416] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPICSProductInfoResponse(8904) (cbBody=82, cbHdr=29)
+[2026-08-12 16:04:35.416] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientPICSAccessTokenRequest(8905) (cbBody=3, cbHdr=32)
+[2026-08-12 16:04:35.517] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=47007, cbHdr=11)
+[2026-08-12 16:04:35.517] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=1727, cbHdr=11)
+[2026-08-12 16:04:35.579] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=47007, cbHdr=11)
+[2026-08-12 16:04:35.579] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=929, cbHdr=11)
+[2026-08-12 16:04:35.626] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=1526, cbHdr=11)
+[2026-08-12 16:04:35.705] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=929, cbHdr=11)
+[2026-08-12 16:04:35.705] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=1727, cbHdr=11)
+[2026-08-12 16:04:35.767] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientPICSAccessTokenResponse(8906) (cbBody=3, cbHdr=29)
+[2026-08-12 16:04:35.768] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=1526, cbHdr=11)
+[2026-08-12 16:04:35.768] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=47007, cbHdr=11)
+[2026-08-12 16:04:35.830] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=1727, cbHdr=11)
+[2026-08-12 16:04:35.830] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=929, cbHdr=11)
+[2026-08-12 16:04:35.830] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=47007, cbHdr=11)
+[2026-08-12 16:04:35.830] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=1526, cbHdr=11)
+[2026-08-12 16:04:35.890] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=929, cbHdr=11)
+[2026-08-12 16:04:35.952] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=1526, cbHdr=11)
+[2026-08-12 16:04:53.459] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientHeartBeat(703) (cbBody=0, cbHdr=23)
+[2026-08-12 16:04:55.550] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=543, cbHdr=58)
+[2026-08-12 16:04:55.550] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: ClientMetrics.ReportClientError#1
+[2026-08-12 16:04:56.274] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=11)
+[2026-08-12 16:04:57.572] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=0, cbHdr=79)
+[2026-08-12 16:04:57.572] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Community.GetUserPartnerEventsAppPriorities#1
+[2026-08-12 16:04:57.712] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientGetUserStats(818) (cbBody=31, cbHdr=32)
+[2026-08-12 16:04:57.715] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=9, cbHdr=54)
+[2026-08-12 16:04:57.715] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Player.GetPlayNext#1
+[2026-08-12 16:04:57.715] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=9, cbHdr=54)
+[2026-08-12 16:04:57.715] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Player.GetPlayNext#1
+[2026-08-12 16:04:57.944] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=81)
+[2026-08-12 16:04:57.944] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Community.GetUserPartnerEventsAppPriorities#1
+[2026-08-12 16:04:58.128] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientGetUserStatsResponse(819) (cbBody=57376, cbHdr=29)
+[2026-08-12 16:04:58.131] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=23, cbHdr=56)
+[2026-08-12 16:04:58.131] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Player.GetPlayNext#1
+[2026-08-12 16:04:58.131] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=23, cbHdr=56)
+[2026-08-12 16:04:58.131] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Player.GetPlayNext#1
+[2026-08-12 16:04:58.131] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientGetUserStats(818) (cbBody=31, cbHdr=32)
+[2026-08-12 16:04:58.500] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientGetUserStatsResponse(819) (cbBody=18669, cbHdr=29)
+[2026-08-12 16:04:59.459] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientGetUserStats(818) (cbBody=31, cbHdr=32)
+[2026-08-12 16:04:59.613] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=16, cbHdr=76)
+[2026-08-12 16:04:59.613] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:04:59.613] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=4, cbHdr=65)
+[2026-08-12 16:04:59.613] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Player.GetFriendsGameplayInfo#1
+[2026-08-12 16:04:59.613] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=7, cbHdr=66)
+[2026-08-12 16:04:59.613] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Cloud.GetAppFileChangelist#1
+[2026-08-12 16:04:59.613] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=40, cbHdr=62)
+[2026-08-12 16:04:59.613] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: PublishedFile.GetUserFiles#1
+[2026-08-12 16:04:59.613] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=6, cbHdr=67)
+[2026-08-12 16:04:59.613] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserNews.GetAppDetailsSpotlight#1
+[2026-08-12 16:04:59.613] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=67, cbHdr=52)
+[2026-08-12 16:04:59.613] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: StoreQuery.Query#1
+[2026-08-12 16:04:59.613] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=23, cbHdr=56)
+[2026-08-12 16:04:59.613] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserNews.GetUserNews#1
+[2026-08-12 16:04:59.613] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=19, cbHdr=64)
+[2026-08-12 16:04:59.613] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserGameActivity.GetActivity#1
+[2026-08-12 16:04:59.613] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=27, cbHdr=56)
+[2026-08-12 16:04:59.613] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: StoreBrowse.GetItems#1
+[2026-08-12 16:04:59.614] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=16, cbHdr=76)
+[2026-08-12 16:04:59.614] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:04:59.965] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientGetUserStatsResponse(819) (cbBody=133688, cbHdr=29)
+[2026-08-12 16:04:59.972] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=4, cbHdr=61)
+[2026-08-12 16:04:59.972] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: PublishedFile.GetUserFiles#1
+[2026-08-12 16:04:59.972] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=13, cbHdr=66)
+[2026-08-12 16:04:59.972] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserGameActivity.GetActivity#1
+[2026-08-12 16:04:59.972] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=6, cbHdr=64)
+[2026-08-12 16:04:59.972] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Cloud.GetAppFileChangelist#1
+[2026-08-12 16:04:59.972] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=30, cbHdr=68)
+[2026-08-12 16:04:59.972] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: ClientMetrics.ClientCloudAppSyncStats#1
+[2026-08-12 16:04:59.972] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=81)
+[2026-08-12 16:04:59.972] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:04:59.972] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=81)
+[2026-08-12 16:04:59.972] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:04:59.972] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=69)
+[2026-08-12 16:04:59.972] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserNews.GetAppDetailsSpotlight#1
+[2026-08-12 16:04:59.972] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=53, cbHdr=58)
+[2026-08-12 16:04:59.972] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: StoreBrowse.GetItems#1
+[2026-08-12 16:04:59.972] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=67)
+[2026-08-12 16:04:59.972] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Player.GetFriendsGameplayInfo#1
+[2026-08-12 16:04:59.972] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=8, cbHdr=54)
+[2026-08-12 16:04:59.972] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: StoreQuery.Query#1
+[2026-08-12 16:04:59.972] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=133, cbHdr=58)
+[2026-08-12 16:04:59.973] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserNews.GetUserNews#1
+[2026-08-12 16:05:00.011] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientGetUserStats(818) (cbBody=31, cbHdr=32)
+[2026-08-12 16:05:00.014] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=16, cbHdr=76)
+[2026-08-12 16:05:00.014] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:00.014] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=4, cbHdr=65)
+[2026-08-12 16:05:00.014] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Player.GetFriendsGameplayInfo#1
+[2026-08-12 16:05:00.014] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=40, cbHdr=62)
+[2026-08-12 16:05:00.014] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: PublishedFile.GetUserFiles#1
+[2026-08-12 16:05:00.014] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=7, cbHdr=66)
+[2026-08-12 16:05:00.014] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Cloud.GetAppFileChangelist#1
+[2026-08-12 16:05:00.014] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=6, cbHdr=67)
+[2026-08-12 16:05:00.014] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserNews.GetAppDetailsSpotlight#1
+[2026-08-12 16:05:00.014] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=67, cbHdr=52)
+[2026-08-12 16:05:00.014] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: StoreQuery.Query#1
+[2026-08-12 16:05:00.015] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=23, cbHdr=56)
+[2026-08-12 16:05:00.015] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserNews.GetUserNews#1
+[2026-08-12 16:05:00.015] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=19, cbHdr=64)
+[2026-08-12 16:05:00.015] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserGameActivity.GetActivity#1
+[2026-08-12 16:05:00.015] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=27, cbHdr=56)
+[2026-08-12 16:05:00.015] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: StoreBrowse.GetItems#1
+[2026-08-12 16:05:00.015] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=16, cbHdr=58)
+[2026-08-12 16:05:00.015] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Player.GetPostedStatus#1
+[2026-08-12 16:05:00.015] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=16, cbHdr=58)
+[2026-08-12 16:05:00.015] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Player.GetPostedStatus#1
+[2026-08-12 16:05:00.027] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=16, cbHdr=76)
+[2026-08-12 16:05:00.027] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:00.316] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=4, cbHdr=61)
+[2026-08-12 16:05:00.316] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: PublishedFile.GetUserFiles#1
+[2026-08-12 16:05:00.316] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=81)
+[2026-08-12 16:05:00.316] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:00.316] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=13, cbHdr=66)
+[2026-08-12 16:05:00.316] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserGameActivity.GetActivity#1
+[2026-08-12 16:05:00.316] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=32, cbHdr=60)
+[2026-08-12 16:05:00.316] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Player.GetPostedStatus#1
+[2026-08-12 16:05:00.316] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=90, cbHdr=60)
+[2026-08-12 16:05:00.316] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Player.GetPostedStatus#1
+[2026-08-12 16:05:00.316] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=69)
+[2026-08-12 16:05:00.316] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserNews.GetAppDetailsSpotlight#1
+[2026-08-12 16:05:00.316] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=51, cbHdr=58)
+[2026-08-12 16:05:00.316] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: StoreBrowse.GetItems#1
+[2026-08-12 16:05:00.316] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=6, cbHdr=64)
+[2026-08-12 16:05:00.316] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Cloud.GetAppFileChangelist#1
+[2026-08-12 16:05:00.316] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=30, cbHdr=68)
+[2026-08-12 16:05:00.316] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: ClientMetrics.ClientCloudAppSyncStats#1
+[2026-08-12 16:05:00.316] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientGetUserStatsResponse(819) (cbBody=13, cbHdr=29)
+[2026-08-12 16:05:00.546] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=8, cbHdr=54)
+[2026-08-12 16:05:00.546] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: StoreQuery.Query#1
+[2026-08-12 16:05:00.546] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=67)
+[2026-08-12 16:05:00.546] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Player.GetFriendsGameplayInfo#1
+[2026-08-12 16:05:00.546] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=177, cbHdr=58)
+[2026-08-12 16:05:00.546] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserNews.GetUserNews#1
+[2026-08-12 16:05:00.546] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=81)
+[2026-08-12 16:05:00.546] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:00.546] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientGetUserStats(818) (cbBody=31, cbHdr=32)
+[2026-08-12 16:05:00.905] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientGetUserStatsResponse(819) (cbBody=13, cbHdr=29)
+[2026-08-12 16:05:01.199] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=10, cbHdr=76)
+[2026-08-12 16:05:01.199] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Community.GetClanAnnouncementVoteForUser#1
+[2026-08-12 16:05:01.200] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=25, cbHdr=56)
+[2026-08-12 16:05:01.200] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: StoreBrowse.GetItems#1
+[2026-08-12 16:05:01.324] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=10, cbHdr=76)
+[2026-08-12 16:05:01.324] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Community.GetClanAnnouncementVoteForUser#1
+[2026-08-12 16:05:01.479] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=10, cbHdr=76)
+[2026-08-12 16:05:01.479] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Community.GetClanAnnouncementVoteForUser#1
+[2026-08-12 16:05:01.525] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=51, cbHdr=58)
+[2026-08-12 16:05:01.525] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: StoreBrowse.GetItems#1
+[2026-08-12 16:05:01.525] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=4, cbHdr=78)
+[2026-08-12 16:05:01.525] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Community.GetClanAnnouncementVoteForUser#1
+[2026-08-12 16:05:01.710] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=4, cbHdr=78)
+[2026-08-12 16:05:01.710] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Community.GetClanAnnouncementVoteForUser#1
+[2026-08-12 16:05:01.834] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=4, cbHdr=78)
+[2026-08-12 16:05:01.834] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Community.GetClanAnnouncementVoteForUser#1
+[2026-08-12 16:05:05.168] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientGetUserStats(818) (cbBody=31, cbHdr=32)
+[2026-08-12 16:05:05.293] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=16, cbHdr=76)
+[2026-08-12 16:05:05.293] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:05.293] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=4, cbHdr=65)
+[2026-08-12 16:05:05.293] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Player.GetFriendsGameplayInfo#1
+[2026-08-12 16:05:05.293] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=40, cbHdr=62)
+[2026-08-12 16:05:05.293] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: PublishedFile.GetUserFiles#1
+[2026-08-12 16:05:05.293] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=7, cbHdr=66)
+[2026-08-12 16:05:05.293] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Cloud.GetAppFileChangelist#1
+[2026-08-12 16:05:05.293] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=6, cbHdr=67)
+[2026-08-12 16:05:05.293] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserNews.GetAppDetailsSpotlight#1
+[2026-08-12 16:05:05.294] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=67, cbHdr=52)
+[2026-08-12 16:05:05.294] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: StoreQuery.Query#1
+[2026-08-12 16:05:05.294] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=23, cbHdr=56)
+[2026-08-12 16:05:05.294] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserNews.GetUserNews#1
+[2026-08-12 16:05:05.294] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=19, cbHdr=64)
+[2026-08-12 16:05:05.294] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserGameActivity.GetActivity#1
+[2026-08-12 16:05:05.294] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=27, cbHdr=56)
+[2026-08-12 16:05:05.294] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: StoreBrowse.GetItems#1
+[2026-08-12 16:05:05.294] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=16, cbHdr=76)
+[2026-08-12 16:05:05.294] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:05.697] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientGetUserStatsResponse(819) (cbBody=109929, cbHdr=29)
+[2026-08-12 16:05:05.701] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=4, cbHdr=61)
+[2026-08-12 16:05:05.701] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: PublishedFile.GetUserFiles#1
+[2026-08-12 16:05:05.701] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=81)
+[2026-08-12 16:05:05.701] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:05.702] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=13, cbHdr=66)
+[2026-08-12 16:05:05.702] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserGameActivity.GetActivity#1
+[2026-08-12 16:05:05.702] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=81)
+[2026-08-12 16:05:05.702] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:05.702] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=69)
+[2026-08-12 16:05:05.702] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserNews.GetAppDetailsSpotlight#1
+[2026-08-12 16:05:05.702] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=6, cbHdr=64)
+[2026-08-12 16:05:05.702] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Cloud.GetAppFileChangelist#1
+[2026-08-12 16:05:05.702] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=30, cbHdr=68)
+[2026-08-12 16:05:05.702] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: ClientMetrics.ClientCloudAppSyncStats#1
+[2026-08-12 16:05:05.702] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=53, cbHdr=58)
+[2026-08-12 16:05:05.702] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: StoreBrowse.GetItems#1
+[2026-08-12 16:05:05.702] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=67)
+[2026-08-12 16:05:05.702] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Player.GetFriendsGameplayInfo#1
+[2026-08-12 16:05:05.702] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=8, cbHdr=54)
+[2026-08-12 16:05:05.702] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: StoreQuery.Query#1
+[2026-08-12 16:05:05.702] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=59, cbHdr=58)
+[2026-08-12 16:05:05.702] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserNews.GetUserNews#1
+[2026-08-12 16:05:06.051] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=10, cbHdr=76)
+[2026-08-12 16:05:06.051] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Community.GetClanAnnouncementVoteForUser#1
+[2026-08-12 16:05:06.115] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=25, cbHdr=56)
+[2026-08-12 16:05:06.115] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: StoreBrowse.GetItems#1
+[2026-08-12 16:05:06.375] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=4, cbHdr=78)
+[2026-08-12 16:05:06.375] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Community.GetClanAnnouncementVoteForUser#1
+[2026-08-12 16:05:06.499] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=53, cbHdr=58)
+[2026-08-12 16:05:06.499] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: StoreBrowse.GetItems#1
+[2026-08-12 16:05:09.176] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=16, cbHdr=76)
+[2026-08-12 16:05:09.176] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:09.544] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=81)
+[2026-08-12 16:05:09.544] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:09.607] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=16, cbHdr=76)
+[2026-08-12 16:05:09.607] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:09.747] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=27, cbHdr=56)
+[2026-08-12 16:05:09.747] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserNews.GetUserNews#1
+[2026-08-12 16:05:09.747] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=19, cbHdr=64)
+[2026-08-12 16:05:09.747] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserGameActivity.GetActivity#1
+[2026-08-12 16:05:09.917] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=81)
+[2026-08-12 16:05:09.917] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:09.985] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=10, cbHdr=76)
+[2026-08-12 16:05:09.985] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Community.GetClanAnnouncementVoteForUser#1
+[2026-08-12 16:05:09.985] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=25, cbHdr=56)
+[2026-08-12 16:05:09.985] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: StoreBrowse.GetItems#1
+[2026-08-12 16:05:10.105] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=13, cbHdr=66)
+[2026-08-12 16:05:10.105] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserGameActivity.GetActivity#1
+[2026-08-12 16:05:10.105] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=58)
+[2026-08-12 16:05:10.105] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserNews.GetUserNews#1
+[2026-08-12 16:05:10.185] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=27, cbHdr=56)
+[2026-08-12 16:05:10.185] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserNews.GetUserNews#1
+[2026-08-12 16:05:10.185] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=19, cbHdr=64)
+[2026-08-12 16:05:10.185] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserGameActivity.GetActivity#1
+[2026-08-12 16:05:10.186] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=17, cbHdr=58)
+[2026-08-12 16:05:10.186] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Player.GetUserStats#1
+[2026-08-12 16:05:10.260] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=17, cbHdr=76)
+[2026-08-12 16:05:10.260] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:10.260] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=5, cbHdr=65)
+[2026-08-12 16:05:10.260] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Player.GetFriendsGameplayInfo#1
+[2026-08-12 16:05:10.260] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=41, cbHdr=62)
+[2026-08-12 16:05:10.260] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: PublishedFile.GetUserFiles#1
+[2026-08-12 16:05:10.260] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=7, cbHdr=66)
+[2026-08-12 16:05:10.260] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Cloud.GetAppFileChangelist#1
+[2026-08-12 16:05:10.260] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=7, cbHdr=67)
+[2026-08-12 16:05:10.260] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserNews.GetAppDetailsSpotlight#1
+[2026-08-12 16:05:10.260] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=68, cbHdr=52)
+[2026-08-12 16:05:10.260] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: StoreQuery.Query#1
+[2026-08-12 16:05:10.261] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=24, cbHdr=56)
+[2026-08-12 16:05:10.261] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserNews.GetUserNews#1
+[2026-08-12 16:05:10.261] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=20, cbHdr=64)
+[2026-08-12 16:05:10.261] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserGameActivity.GetActivity#1
+[2026-08-12 16:05:10.261] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=28, cbHdr=56)
+[2026-08-12 16:05:10.261] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: StoreBrowse.GetItems#1
+[2026-08-12 16:05:10.261] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=17, cbHdr=76)
+[2026-08-12 16:05:10.261] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:10.353] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=4, cbHdr=78)
+[2026-08-12 16:05:10.353] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Community.GetClanAnnouncementVoteForUser#1
+[2026-08-12 16:05:10.354] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=53, cbHdr=58)
+[2026-08-12 16:05:10.354] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: StoreBrowse.GetItems#1
+[2026-08-12 16:05:10.538] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=13, cbHdr=66)
+[2026-08-12 16:05:10.538] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserGameActivity.GetActivity#1
+[2026-08-12 16:05:10.726] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=166520, cbHdr=57)
+[2026-08-12 16:05:10.726] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Player.GetUserStats#1
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=58)
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserNews.GetUserNews#1
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=4, cbHdr=61)
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: PublishedFile.GetUserFiles#1
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=14, cbHdr=66)
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserGameActivity.GetActivity#1
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=69)
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserNews.GetAppDetailsSpotlight#1
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=81)
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=81)
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=6, cbHdr=64)
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Cloud.GetAppFileChangelist#1
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=30, cbHdr=68)
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: ClientMetrics.ClientCloudAppSyncStats#1
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=56, cbHdr=58)
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: StoreBrowse.GetItems#1
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=67)
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Player.GetFriendsGameplayInfo#1
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=477, cbHdr=54)
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: StoreQuery.Query#1
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=59, cbHdr=58)
+[2026-08-12 16:05:10.733] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserNews.GetUserNews#1
+[2026-08-12 16:05:11.207] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=10, cbHdr=76)
+[2026-08-12 16:05:11.207] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Community.GetClanAnnouncementVoteForUser#1
+[2026-08-12 16:05:11.207] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=26, cbHdr=56)
+[2026-08-12 16:05:11.207] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: StoreBrowse.GetItems#1
+[2026-08-12 16:05:11.405] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=540, cbHdr=68)
+[2026-08-12 16:05:11.406] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: PublishedFile.GetUserVoteSummary#1
+[2026-08-12 16:05:11.515] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=4, cbHdr=78)
+[2026-08-12 16:05:11.515] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Community.GetClanAnnouncementVoteForUser#1
+[2026-08-12 16:05:11.515] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=56, cbHdr=58)
+[2026-08-12 16:05:11.515] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: StoreBrowse.GetItems#1
+[2026-08-12 16:05:12.013] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=1020, cbHdr=70)
+[2026-08-12 16:05:12.013] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: PublishedFile.GetUserVoteSummary#1
+[2026-08-12 16:05:14.629] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=11)
+[2026-08-12 16:05:16.698] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=16, cbHdr=76)
+[2026-08-12 16:05:16.699] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:17.068] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=81)
+[2026-08-12 16:05:17.068] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:17.226] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=27, cbHdr=56)
+[2026-08-12 16:05:17.226] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserNews.GetUserNews#1
+[2026-08-12 16:05:17.226] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=19, cbHdr=64)
+[2026-08-12 16:05:17.226] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserGameActivity.GetActivity#1
+[2026-08-12 16:05:17.396] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=540, cbHdr=68)
+[2026-08-12 16:05:17.396] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: PublishedFile.GetUserVoteSummary#1
+[2026-08-12 16:05:17.565] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=13, cbHdr=66)
+[2026-08-12 16:05:17.565] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserGameActivity.GetActivity#1
+[2026-08-12 16:05:17.565] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=58)
+[2026-08-12 16:05:17.565] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserNews.GetUserNews#1
+[2026-08-12 16:05:17.749] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=1020, cbHdr=70)
+[2026-08-12 16:05:17.749] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: PublishedFile.GetUserVoteSummary#1
+[2026-08-12 16:05:28.831] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=85, cbHdr=57)
+[2026-08-12 16:05:28.831] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: ClientMetrics.ReportReactUsage#1
+[2026-08-12 16:05:42.638] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientGetUserStats(818) (cbBody=31, cbHdr=32)
+[2026-08-12 16:05:42.763] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=16, cbHdr=76)
+[2026-08-12 16:05:42.763] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:42.763] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=4, cbHdr=65)
+[2026-08-12 16:05:42.763] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Player.GetFriendsGameplayInfo#1
+[2026-08-12 16:05:42.763] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=40, cbHdr=62)
+[2026-08-12 16:05:42.763] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: PublishedFile.GetUserFiles#1
+[2026-08-12 16:05:42.763] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=7, cbHdr=66)
+[2026-08-12 16:05:42.763] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: Cloud.GetAppFileChangelist#1
+[2026-08-12 16:05:42.763] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=6, cbHdr=67)
+[2026-08-12 16:05:42.763] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserNews.GetAppDetailsSpotlight#1
+[2026-08-12 16:05:42.763] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=23, cbHdr=56)
+[2026-08-12 16:05:42.763] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserNews.GetUserNews#1
+[2026-08-12 16:05:42.763] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=19, cbHdr=64)
+[2026-08-12 16:05:42.763] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserGameActivity.GetActivity#1
+[2026-08-12 16:05:42.763] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=25, cbHdr=56)
+[2026-08-12 16:05:42.763] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: StoreBrowse.GetItems#1
+[2026-08-12 16:05:42.764] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=16, cbHdr=76)
+[2026-08-12 16:05:42.764] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:43.178] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgClientGetUserStatsResponse(819) (cbBody=168798, cbHdr=29)
+[2026-08-12 16:05:43.183] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=4, cbHdr=61)
+[2026-08-12 16:05:43.183] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: PublishedFile.GetUserFiles#1
+[2026-08-12 16:05:43.183] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=81)
+[2026-08-12 16:05:43.183] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:43.184] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=81)
+[2026-08-12 16:05:43.184] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:43.184] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=137, cbHdr=66)
+[2026-08-12 16:05:43.184] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserGameActivity.GetActivity#1
+[2026-08-12 16:05:43.184] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=69)
+[2026-08-12 16:05:43.184] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserNews.GetAppDetailsSpotlight#1
+[2026-08-12 16:05:43.184] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=128, cbHdr=58)
+[2026-08-12 16:05:43.184] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: StoreBrowse.GetItems#1
+[2026-08-12 16:05:43.184] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=6, cbHdr=64)
+[2026-08-12 16:05:43.184] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Cloud.GetAppFileChangelist#1
+[2026-08-12 16:05:43.184] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=30, cbHdr=68)
+[2026-08-12 16:05:43.184] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: ClientMetrics.ClientCloudAppSyncStats#1
+[2026-08-12 16:05:43.184] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=6740, cbHdr=58)
+[2026-08-12 16:05:43.184] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserNews.GetUserNews#1
+[2026-08-12 16:05:43.184] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=36, cbHdr=67)
+[2026-08-12 16:05:43.184] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: Player.GetFriendsGameplayInfo#1
+[2026-08-12 16:05:43.184] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=17, cbHdr=76)
+[2026-08-12 16:05:43.184] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:43.536] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=81)
+[2026-08-12 16:05:43.536] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserReviews.GetIndividualRecommendations#1
+[2026-08-12 16:05:43.674] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=28, cbHdr=56)
+[2026-08-12 16:05:43.675] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserNews.GetUserNews#1
+[2026-08-12 16:05:43.675] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodCallFromClient(151) (cbBody=20, cbHdr=64)
+[2026-08-12 16:05:43.675] [debug] [tid=11124] [Hooks_NetPacket.cpp:919 `anonymous-namespace'::SendServiceJob()] Send target_job_name: UserGameActivity.GetActivity#1
+[2026-08-12 16:05:44.030] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=14, cbHdr=66)
+[2026-08-12 16:05:44.030] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserGameActivity.GetActivity#1
+[2026-08-12 16:05:44.030] [debug] [tid=11124] [Hooks_NetPacket.cpp:1010 `anonymous-namespace'::RecvJob()] Recv eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=58)
+[2026-08-12 16:05:44.030] [debug] [tid=11124] [Hooks_NetPacket.cpp:977 `anonymous-namespace'::RecvServiceJob()] Recv target_job_name: UserNews.GetUserNews#1
+[2026-08-12 16:05:51.514] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgClientLogOff(706) (cbBody=0, cbHdr=23)
+[2026-08-12 16:05:51.950] [debug] [tid=11124] [Hooks_NetPacket.cpp:939 `anonymous-namespace'::SendJob()] Send eMsg k_EMsgServiceMethodResponse(147) (cbBody=0, cbHdr=11)
